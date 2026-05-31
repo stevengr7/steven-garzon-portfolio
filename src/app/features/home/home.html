@@ -1,0 +1,123 @@
+<app-navbar></app-navbar>
+
+<section
+  id="home"
+  aria-labelledby="home-title"
+  class="relative min-h-screen overflow-hidden bg-[#050816] text-white"
+>
+  <div
+    aria-hidden="true"
+    class="absolute -left-32 top-0 h-[420px] w-[420px] rounded-full bg-cyan-500/20 blur-[140px] md:h-[650px] md:w-[650px] md:blur-[180px]"
+  ></div>
+
+  <div
+    aria-hidden="true"
+    class="absolute -right-32 bottom-0 h-[420px] w-[420px] rounded-full bg-purple-500/20 blur-[140px] md:h-[650px] md:w-[650px] md:blur-[180px]"
+  ></div>
+
+  <div
+    class="relative z-10 flex min-h-screen flex-col items-center justify-center px-5 pb-16 pt-40 text-center sm:px-6 md:pt-32 lg:pt-24"
+  >
+    <p
+      class="mb-5 max-w-3xl text-[0.68rem] uppercase leading-relaxed tracking-[0.24em] text-cyan-400 sm:text-xs sm:tracking-[0.35em] md:text-sm"
+    >
+      SOFTWARE ENGINEER · BSS SPECIALIST · TELECOM SPECIALIST
+    </p>
+
+    <h1
+      id="home-title"
+      class="max-w-7xl text-5xl font-black leading-[0.95] sm:text-6xl md:text-8xl lg:text-[8.5rem]"
+    >
+      Steven
+      <span
+        class="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 bg-clip-text text-transparent"
+      >
+        Garzón
+      </span>
+    </h1>
+
+    <h2
+      class="mt-7 max-w-5xl text-2xl font-light leading-tight text-gray-300 sm:text-3xl md:text-5xl"
+    >
+      Building global telecom and BSS solutions.
+    </h2>
+
+    <p
+      class="mt-5 max-w-4xl text-base leading-relaxed text-gray-400 md:text-lg"
+    >
+      Software Engineer focused on BSS, Oracle BRM, backend development,
+      telecom operations and cloud infrastructure.
+    </p>
+
+    <div class="mt-9 flex w-full flex-col justify-center gap-4 sm:w-auto sm:flex-row sm:flex-wrap">
+      <a
+        href="#experience"
+        class="rounded-xl bg-cyan-500 px-8 py-4 text-center font-semibold text-black transition duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+      >
+        View Experience
+      </a>
+
+      <a
+        href="/resume/Steven_Garzon_Resume.pdf"
+        download
+        class="rounded-xl border border-gray-700 px-8 py-4 text-center font-semibold transition duration-300 hover:border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+      >
+        Download Resume
+      </a>
+    </div>
+
+    <dl class="mt-14 grid w-full max-w-4xl grid-cols-2 gap-8 md:mt-16 md:grid-cols-4 md:gap-12">
+      <div>
+        <dt class="text-4xl font-bold text-cyan-400 md:text-5xl">4+</dt>
+        <dd class="mt-2 text-sm text-gray-400 md:text-base">Years Experience</dd>
+      </div>
+
+      <div>
+        <dt class="text-4xl font-bold text-cyan-400 md:text-5xl">20+</dt>
+        <dd class="mt-2 text-sm text-gray-400 md:text-base">Client Projects</dd>
+      </div>
+
+      <div>
+        <dt class="text-4xl font-bold text-cyan-400 md:text-5xl">30+</dt>
+        <dd class="mt-2 text-sm text-gray-400 md:text-base">Technologies</dd>
+      </div>
+
+      <div>
+        <dt class="text-4xl font-bold text-cyan-400 md:text-5xl">10+</dt>
+        <dd class="mt-2 text-sm text-gray-400 md:text-base">Countries & Regions</dd>
+      </div>
+    </dl>
+
+    <div
+      aria-label="Companies Steven has worked with"
+      class="mt-14 flex flex-wrap items-center justify-center gap-8 opacity-90 sm:gap-12"
+    >
+      <img
+        src="/logos/companies/nokia.svg"
+        alt="Nokia"
+        class="h-7 max-w-[130px] object-contain sm:h-8 sm:max-w-[150px]"
+      />
+
+      <img
+        src="/logos/companies/oracle.svg"
+        alt="Oracle"
+        class="h-7 max-w-[130px] object-contain sm:h-8 sm:max-w-[150px]"
+      />
+
+      <img
+        src="/logos/companies/iridian.png"
+        alt="Iridian"
+        class="h-7 max-w-[130px] object-contain sm:h-8 sm:max-w-[150px]"
+      />
+    </div>
+  </div>
+</section>
+
+<app-global-impact></app-global-impact>
+<app-about></app-about>
+<app-experience></app-experience>
+<app-highlights></app-highlights>
+<app-tech-stack></app-tech-stack>
+<app-education></app-education>
+<app-certifications></app-certifications>
+<app-contact></app-contact>
